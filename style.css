@@ -12,6 +12,19 @@ body{
     background-color: rgb(80, 80, 168);
 }
 
+.click{
+    background-color: #3882f6;
+    color: white;
+    border-radius: 16px;
+    border: 1px solid rgb(80, 80, 168);
+}
+
+h1{
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
 .header{
     display: flex;
     justify-content: space-around;
@@ -37,9 +50,61 @@ a{
     display: flex;
     justify-content:space-evenly;
     justify-items: center;
+    padding-bottom: 32px;
 }
 
 .text{
     width: 350px;
     align-items: center;
+}
+
+.section-two{
+    padding: 16px 32px;
+}
+
+.title{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    text-align: center;
+}
+
+.card{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: 22px 16px;
+    border-radius: 16px;
+    gap: 16px;
+}
+
+.parfum{
+    width: 250px;
+    justify-content: space-evenly;
+}
+
+.scent{
+    border-radius: 16px;
+}
+
+.section-three{
+    display: flex;
+    flex-direction: column;
+    background-color: #e5e7eb;
+    padding: 32px 16px;
+    justify-content: center;
+    align-items: center;
+}
+
+.quote{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    width: 500px
+}
+
+.person{
+    align-self: center;
+    width: 500px;
+    font-weight: bold;
 }
