@@ -1,0 +1,45 @@
+body{
+    font-family: "Roboto", sans-serif;
+
+}
+
+.section-one{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    color: white;
+    padding: 36px 16px;
+    background-color: rgb(80, 80, 168);
+}
+
+.header{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 36px;;
+}
+
+.links{
+    list-style-type: none;
+    display: flex;
+    gap: 32px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.logo{
+    border-radius: 50%;
+}
+
+.content{
+    display: flex;
+    justify-content:space-evenly;
+    justify-items: center;
+}
+
+.text{
+    width: 350px;
+    align-items: center;
+}
