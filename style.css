@@ -1,6 +1,6 @@
 body{
     font-family: "Roboto", sans-serif;
-
+    height: 100%;
 }
 
 .section-one{
@@ -55,7 +55,6 @@ a{
 
 .text{
     width: 350px;
-    align-items: center;
 }
 
 .section-two{
@@ -81,6 +80,7 @@ a{
 .parfum{
     width: 250px;
     justify-content: space-evenly;
+    font-weight: 900;
 }
 
 .scent{
@@ -94,17 +94,45 @@ a{
     padding: 32px 16px;
     justify-content: center;
     align-items: center;
+
 }
 
 .quote{
     font-size: 36px;
     color: #1f2937;
     font-weight: 300;
-    width: 500px
+    width: 600px;
+    align-self: center;
 }
 
 .person{
-    align-self: center;
-    width: 500px;
+    align-self: flex-end;
+    width: 600px;
     font-weight: bold;
+}
+
+.section-four{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    color:antiquewhite;
+    justify-content: center;
+    padding: 50px;
+}
+
+.product{
+    background-color: #3882f6;
+    justify-content: space-evenly;
+    align-items: center;
+    display: flex;
+    padding: 16px 32px;
+    width: 1000px;
+    height: 65px;
+}
+
+.visit{
+    background-color: #3882f6;
+    border: 1px solid white;
+    color: white;
+    width: 80px;
 }
