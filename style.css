@@ -117,7 +117,7 @@ a{
     width: 100%;
     color:antiquewhite;
     justify-content: center;
-    padding: 50px;
+    padding: 80px;
 }
 
 .product{
@@ -135,4 +135,12 @@ a{
     border: 1px solid white;
     color: white;
     width: 80px;
+}
+
+.footer{
+    display: flex;
+    background-color: #1f2937;
+    color:rgb(191, 191, 226);
+    justify-content: center;
+    padding: 18px;
 }
